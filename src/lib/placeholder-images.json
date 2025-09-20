@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "deep-dive-logo",
+      "description": "A logo for Deep Dive Training app",
+      "imageUrl": "https://picsum.photos/seed/1/200/200",
+      "imageHint": "brain circuit"
+    }
+  ]
 }
